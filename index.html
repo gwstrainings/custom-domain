@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Testing Sandbox</title>
+    <style>
+        /* Basic CSS to make the test page readable */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px auto;
+            max-width: 800px;
+            color: #333;
+        }
+        .test-box {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        button {
+            padding: 8px 16px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HTML Test Page</h1>
+        <p>Use this page to test CSS styles, DOM manipulation, or browser rendering.</p>
+    </header>
+
+    <hr>
+
+    <section class="test-box">
+        <h2>1. Typography & Formatting</h2>
+        <p>This is a standard paragraph. You can use it to test <strong>bold text</strong>, <em>italic text</em>, or <a href="#" onclick="return false;">hyperlinks</a>.</p>
+        <blockquote>"This is a blockquote element for testing indented or quoted text."</blockquote>
+    </section>
+
+    <section class="test-box">
+        <h2>2. Lists</h2>
+        <ul>
+            <li>Unordered list item 1</li>
+            <li>Unordered list item 2</li>
+            <li>Unordered list item 3</li>
+        </ul>
+    </section>
+
+    <section class="test-box">
+        <h2>3. Form Inputs</h2>
+        <form id="testForm" onsubmit="event.preventDefault(); alert('Form submitted successfully!');">
+            <label for="username">Text Input:</label><br>
+            <input type="text" id="username" name="username" placeholder="Type something..." required><br><br>
+
+            <label for="options">Dropdown Select:</label><br>
+            <select id="options" name="options">
+                <option value="option1">Option 1</option>
+                <option value="option2">Option 2</option>
+            </select><br><br>
+
+            <button type="submit">Submit Form</button>
+        </form>
+    </section>
+
+    <section class="test-box">
+        <h2>4. JavaScript Test</h2>
+        <p id="js-text">Click the button below to change this text.</p>
+        <button onclick="changeText()">Test JavaScript</button>
+    </section>
+
+    <script>
+        // Simple JavaScript function to test browser interactivity
+        function changeText() {
+            const textElement = document.getElementById('js-text');
+            if (textElement.innerHTML.includes('changed')) {
+                textElement.innerHTML = 'Click the button below to change this text.';
+                textElement.style.color = '#333';
+            } else {
+                textElement.innerHTML = '✨ JavaScript is working! The text has changed.';
+                textElement.style.color = 'green';
+            }
+        }
+    </script>
+
+</body>
+</html>
